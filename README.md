@@ -132,6 +132,30 @@ Status: In development.
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
 ![WSL](https://img.shields.io/badge/WSL-0078D4?style=flat-square)
 
+## Open Source Contributions
+
+Участь у спільноті Open Source, дослідження
+інфраструктурних проблем та звітування про помилки.
+
+### Prometheus Community — Windows Exporter
+
+[![Repository](https://img.shields.io/badge/windows__exporter-Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)](https://github.com/prometheus-community/windows_exporter)
+
+| Contribution | Area |
+| --- | --- |
+| [Issue #1382](https://github.com/prometheus-community/windows_exporter/issues/1382) | Textfile Collector & MSI Installation |
+| [Issue #1950](https://github.com/prometheus-community/windows_exporter/issues/1950) | Windows Service Metrics |
+| [Issue #2049](https://github.com/prometheus-community/windows_exporter/issues/2049) | Ansible Automation & Deployment |
+
+**Focus areas:**
+
+- Infrastructure Monitoring
+- Windows Server Automation
+- Prometheus Exporters
+- Custom Metrics
+- Troubleshooting & Bug Reporting
+- Ansible Configuration Management
+
 ## Education
 
 **State University of Information and Communication Technologies**
